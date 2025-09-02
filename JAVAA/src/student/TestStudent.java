@@ -25,6 +25,7 @@ public class TestStudent {
 		OnlineStudent os=new OnlineStudent(14,"Kiara","EEE",'Z',"GMEET",100);
 		os.displayInfo();
 		os.payfee();
+		
 		//rs.payfee();
 		//student1.payfee();
 		//student2.payfee();
